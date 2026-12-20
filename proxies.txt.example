@@ -1,5 +1,0 @@
-# one proxy per line, any of these formats:
-1.2.3.4:8080
-1.2.3.4:8080:user:pass
-http://user:pass@1.2.3.4:8080
-socks5://user:pass@1.2.3.4:1080
